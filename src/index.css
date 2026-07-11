@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-uzum: #7000ff;
+  --color-uzum-soft: #ede3ff;
+  --color-uzum-light: #b492ff;
+  --color-ink: #1f2026;
+  --color-muted: #8b8e99;
+  --color-line: #e8e8f0;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-ink antialiased;
+  }
+}
